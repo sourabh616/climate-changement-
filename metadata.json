@@ -1,0 +1,5 @@
+{
+  "name": "EcoAction - Sustainable Future",
+  "description": "A conversion-focused platform for climate change awareness and direct action.",
+  "requestFramePermissions": ["geolocation"]
+}
